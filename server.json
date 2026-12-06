@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.getvillageapp/village",
+  "title": "Village",
+  "description": "Pregnancy and postnatal classes in London, NYC and Paris with prices, plus UK maternity pay.",
+  "version": "1.0.0",
+  "websiteUrl": "https://getvillageapp.com/village/connect",
+  "icons": [{ "src": "https://getvillageapp.com/village-icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://getvillageapp.com/village/mcp" }]
+}

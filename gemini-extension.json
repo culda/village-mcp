@@ -1,0 +1,6 @@
+{
+  "name": "village",
+  "version": "1.0.0",
+  "description": "Find pregnancy and postnatal classes in London, New York and Paris with published prices, and look up UK employer maternity pay. Free, no key.",
+  "mcpServers": { "village": { "httpUrl": "https://getvillageapp.com/village/mcp" } }
+}
